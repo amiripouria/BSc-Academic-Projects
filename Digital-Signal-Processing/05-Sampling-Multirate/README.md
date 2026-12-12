@@ -12,12 +12,12 @@ This repository contains the MATLAB simulations, source code, and formal LaTeX t
 
 ## Repository Structure
 - `/src` : Contains the complete MATLAB simulation script (`sampling_multirate.m`).
-- `/report` : Contains the LaTeX source code (`report.tex`) for the technical report.
+- `/report` : Contains the LaTeX PDF File for the technical report.
 - `/images` : High-resolution exports of the generated time-domain and frequency-domain plots.
 
 ## How to Run
 1. Open MATLAB and navigate to the `/src` directory.
-2. Execute `lab7_sampling_multirate.m` (or run section-by-section using `%%` cells).
+2. Execute `sampling_multirate.m` (or run section-by-section using `%%` cells).
 3. The script will generate six figures illustrating sampling effects, Nyquist reconstruction, and multirate time/frequency responses.
 
 ## Tools & Technologies
